@@ -34,6 +34,7 @@ const promoState = {
 };
 
 let filterSummaryTimer = null;
+let filterSummaryTop = null;
 
 const elements = {
     headerSearch: document.getElementById('header-search'),

@@ -511,7 +511,7 @@ main {
     transform: translateX(30%);
     pointer-events: none;
     transition: opacity 220ms ease, transform 220ms ease, background 180ms ease;
-    z-index: 5;
+    z-index: 106;
 }
 
 .catalog-filter__summary .btn {
@@ -520,33 +520,39 @@ main {
     font-size: 0.78rem;
     border-radius: 12px;
     box-shadow: none;
+    z-index: 105;
 }
 
 .catalog-filter__summary.is-visible {
     opacity: 1;
     transform: translateX(0);
     pointer-events: auto;
+    z-index: 104;
 }
 
 .catalog-filter__summary.is-sleeping {
     opacity: 0.45;
     transform: translateX(70%);
     pointer-events: auto;
+    z-index: 103;
 }
 
 .catalog-filter__scroll {
     overflow-y: auto;
     padding-right: 0.4rem;
     height: 100%;
+    z-index: 102;
 }
 
 .catalog-filter__scroll::-webkit-scrollbar {
     width: 6px;
+    z-index: 101;
 }
 
 .catalog-filter__scroll::-webkit-scrollbar-thumb {
     background: rgba(18, 23, 35, 0.2);
     border-radius: 999px;
+    z-index: 100;
 }
 
 .filter-search {
@@ -671,6 +677,7 @@ main {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
     gap: 1.6rem;
+    z-index: 1;
 }
 
 .catalog-card {
@@ -681,6 +688,7 @@ main {
     overflow: hidden;
     box-shadow: 0 26px 70px -50px rgba(18, 23, 35, 0.45);
     transition: transform var(--transition), box-shadow var(--transition);
+    z-index: 2;
 }
 
 .catalog-card:hover {
@@ -749,7 +757,6 @@ main {
     display: block;
     color: var(--text);
     font-weight: 600;
-}
     border-radius: 999px;
     font-size: 0.75rem;
     font-weight: 500;
